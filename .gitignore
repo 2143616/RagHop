@@ -1,0 +1,22 @@
+# 模型文件（太大，运行时从 Hugging Face 下载）
+models/
+
+# 上传的数据和输出
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+.junie/
+.gradio/
+
+# 测试文件
+测试PDF/
+
+# 生成的 HTML（README 导出）
+README.html
+README_rag.html
